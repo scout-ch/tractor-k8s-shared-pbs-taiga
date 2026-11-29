@@ -36,9 +36,6 @@ spec:
           image: ghcr.io/scout-ch/pbs-taiga-back:latest@sha256:beda5786ca306793dd97da3e9a6257ba1fe45003f4c0b2fff0f3ead6e4a0224d
           command: ["/taiga-back/docker/migration.sh"]
           resources:
-            requests:
-              memory: "256Mi"
-              cpu: "250m"
             limits:
               memory: "512Mi"
               cpu: "500m"

@@ -33,7 +33,7 @@ spec:
             claimName: taiga-media
       containers:
         - name: taiga-back
-          image: ghcr.io/scout-ch/pbs-taiga-back:latest@sha256:beda5786ca306793dd97da3e9a6257ba1fe45003f4c0b2fff0f3ead6e4a0224d
+          image: ghcr.io/scout-ch/pbs-taiga-back:latest@sha256:f9fb7c4f1661e52b0cd3a2e0ec92f1eeb2cf1f1f140f4a38f8189571f6436168
           command: ["/taiga-back/docker/migration.sh"]
           envFrom:
             - configMapRef:

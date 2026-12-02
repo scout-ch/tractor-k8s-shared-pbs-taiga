@@ -33,7 +33,7 @@ spec:
         - name: taiga-events-rabbitmq
           # Can't update post 4.1.0 because of breaking changes:
           # https://github.com/rabbitmq/rabbitmq-server/blob/main/release-notes/4.1.0.md#initial-amqp-0-9-1-maximum-frame-size
-          image: rabbitmq:4.0.9-management-alpine@sha256:ed36c11bd656ebe8d91c00466e6b1c26752c2832230b54ea5bf1d09127927e4f
+          image: rabbitmq:4.0.9-management-alpine@sha256:0c850e3465f3ed25cf8c72d68838b1991aa1742cc6d8b72be63bbd61e783030a
           ports:
             - containerPort: 5672
           resources:

@@ -32,7 +32,7 @@ spec:
       containers:
         - name: taiga-async-rabbitmq
           # do not use version > 4.3, as we rely on deprecated features
-          image: rabbitmq:4.3-management-alpine@sha256:e020a4dfb49481b66f6aab971003953d8550788ee67cd1c6256326d5411f24cf
+          image: rabbitmq:4.3-management-alpine@sha256:6f43693c5647cc3f5a745a7cadb2835cf48a40cb55b37bf348c89ee8fb469693
           ports:
             - containerPort: 5672
           resources:

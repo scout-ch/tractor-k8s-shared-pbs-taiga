@@ -21,7 +21,7 @@ spec:
         kaas.infomaniak.cloud/instance-pool: pck-2tvwejg-pne
       containers:
         - name: taiga-front
-          image: ghcr.io/scout-ch/pbs-taiga-front:latest@sha256:d1364325ddd75ee4a8bf55fec9df4ab1df58932a4dfec4897685a0fe9246c27c
+          image: ghcr.io/scout-ch/pbs-taiga-front:latest@sha256:dc9c19793db47e26ee278bc7da9c4a75f4c0b589497f0b4f5b427146c1a502e7
           ports:
             - containerPort: 80
           env:

@@ -28,7 +28,7 @@ spec:
             claimName: taiga-media
       containers:
         - name: taiga-back
-          image: ghcr.io/scout-ch/pbs-taiga-back:latest@sha256:80a0deab7fc635e7d924b49e23e4a4667fadd9f2861953933bac093a786b3230
+          image: ghcr.io/scout-ch/pbs-taiga-back:latest@sha256:9b4c94f67e86cbfd58002740e612a9f5b768a66aa49e1cd9de066b089898df2d
           command: ["/taiga-back/docker/custom_entrypoint.sh"]
           args:
             [

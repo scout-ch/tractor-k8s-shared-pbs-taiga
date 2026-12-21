@@ -144,7 +144,7 @@ spec:
             claimName: taiga-media
       containers:
         - name: taiga-async
-          image: ghcr.io/scout-ch/pbs-taiga-back:latest@sha256:9b4c94f67e86cbfd58002740e612a9f5b768a66aa49e1cd9de066b089898df2d
+          image: ghcr.io/scout-ch/pbs-taiga-back:latest@sha256:4bccc2256237c77a3cac3f655d5d74c73057217f8db58b761a7142b8287e705e
           ports:
             - containerPort: 8000
           command: ["/taiga-back/docker/custom_entrypoint.sh"]
